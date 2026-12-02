@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "category": "Sport",
+      "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
+      "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "AI",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026"
+    },
+    {
+      "category": "Startup",
+      "title": "Pure raises $12.5 million to build a modern market for precious metals",
+      "summary": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"
+    },
+    {
+      "category": "Startup",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+    },
+    {
+      "category": "Startup",
+      "title": "Colossal Biosciences unveils 2 new dire wolf cubs as part of its de-extinction project",
+      "summary": "These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/"
+    },
+    {
+      "category": "Startup",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+    },
+    {
+      "category": "Scienza",
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/"
+    },
+    {
+      "category": "Scienza",
+      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+      "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/"
+    },
+    {
+      "category": "Scienza",
+      "title": "Hubble Spots Sea of Stars",
+      "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/"
+    },
+    {
+      "category": "Scienza",
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+    },
+    {
+      "category": "Cultura",
+      "title": "Sandra Bullock, Anthony Hopkins and more pay tribute to Michael Caine: ‘He was a god in my house’",
+      "summary": "Andrew Lloyd Webber, Mia Farrow and the Muppets remember celebrated British actor, who has died aged 93 Peter Bradshaw on how Caine turned his charisma into an unmistakable movie brand Michael Caine – A life in pictures Michael Caine obituary Tributes have poured in for Michael Caine , the legendary British actor who has died at the age of 93. News of his death was confirmed by his family to Deadline, who wrote: “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning; at home, surrounded by his family – his beloved wife, Shakira, his children and grandchildren, all of whom he loved so very much.” Continue reading...",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "The Guardian Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/01/michael-caine-tributes"
+    },
+    {
+      "category": "Cultura",
+      "title": "You Can See Everything and The Invite lead early charge to the Oscars",
+      "summary": "Documentary and one-location comedy take home major prizes at Gotham awards and New York Film Critics Circle Nathan Fielder’s documentary You Can See Everything and Olivia Wilde’s relationship comedy The Invite have secured early prizes in the race to next year’s Oscars. Last night’s Gotham awards saw The Invite take home best feature and best supporting performance for Penélope Cruz. The actor shared the win with Tom Courtenay who won for the dementia drama Queen at Sea. Continue reading...",
+      "why": "",
+      "published": "2026-12-01",
+      "source": "The Guardian Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/01/gotham-awards-oscar-contenders"
+    }
+  ],
+  "outsideRadar": null,
+  "idea": null,
+  "watch": [],
+  "editorialNote": "Estratti RSS attribuiti, non articoli originali verificati integralmente."
+}
