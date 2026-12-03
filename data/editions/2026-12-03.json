@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "category": "Startup",
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "why": "",
+      "published": "2026-12-03",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/"
+    },
+    {
+      "category": "Sport",
+      "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+      "why": "",
+      "published": "2026-12-03",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "AI",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+    },
+    {
+      "category": "AI",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest"
+    },
+    {
+      "category": "AI",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+    },
+    {
+      "category": "AI",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+    },
+    {
+      "category": "Startup",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "summary": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+    },
+    {
+      "category": "Startup",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+    },
+    {
+      "category": "Scienza",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and successful mission. The evening began with remarks from […]",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+    },
+    {
+      "category": "Scienza",
+      "title": "Approach Above Africa",
+      "summary": "In this Nov. 26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria’s Saoura Valley. The spacecraft docked autonomously at 7:08 a.m. EST Thursday. Get updates on space station activity, including […]",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/approach-above-africa/"
+    },
+    {
+      "category": "Scienza",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "summary": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide flooding. That Kelvin wave can be seen crawling up the coastline in […]",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/"
+    },
+    {
+      "category": "Scienza",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "summary": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat Science Needs: The Sustainable Land Imaging (SLI) Commercial Transition InitiativeNina Pahlevan [NASAS HQ] Christopher Neigh [GSFC]2007 – West MC6:00 PMNASA Space Weather […]",
+      "why": "",
+      "published": "2026-12-02",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/"
+    }
+  ],
+  "outsideRadar": null,
+  "idea": null,
+  "watch": [],
+  "editorialNote": "Estratti RSS attribuiti, non articoli originali verificati integralmente."
+}
