@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-10",
+  "articles": [
+    {
+      "category": "AI",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/"
+    },
+    {
+      "category": "AI",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing"
+    },
+    {
+      "category": "AI",
+      "title": "Honoring human rights defenders",
+      "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/honoring-human-rights-defenders"
+    },
+    {
+      "category": "AI",
+      "title": "Additional privacy information for Australian users",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "OpenAI",
+      "url": "https://openai.com/policies/au-privacy-information"
+    },
+    {
+      "category": "Startup",
+      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
+      "summary": "Rogo, which offers AI powered financial analysis tools for investment banks and other money managers, has raised a $400 million Series E at a $3.75 billion valuation, co-led by Bessemer Venture Partners and General Catalyst.",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"
+    },
+    {
+      "category": "Startup",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
+    },
+    {
+      "category": "Startup",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/"
+    },
+    {
+      "category": "Startup",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    },
+    {
+      "category": "Scienza",
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "summary": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will […]",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+    },
+    {
+      "category": "Scienza",
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "summary": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base […]",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+    },
+    {
+      "category": "Scienza",
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "summary": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center […]",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/"
+    },
+    {
+      "category": "Scienza",
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "summary": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Toward the Galactic […]",
+      "why": "",
+      "published": "2026-12-10",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+    }
+  ],
+  "outsideRadar": null,
+  "idea": null,
+  "watch": [],
+  "editorialNote": "Estratti RSS attribuiti, non articoli originali verificati integralmente."
+}
