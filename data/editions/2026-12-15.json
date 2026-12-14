@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-15",
+  "articles": [
+    {
+      "category": "AI",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/norad-tracks-santa-2026"
+    },
+    {
+      "category": "AI",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
+      "category": "AI",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/is-insurance-the-answer"
+    },
+    {
+      "category": "AI",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+    },
+    {
+      "category": "Startup",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/"
+    },
+    {
+      "category": "Scienza",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical performance and inform planned spacecraft redesigns needed […]",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/"
+    },
+    {
+      "category": "Scienza",
+      "title": "Cyclones Spinning in Opposite Directions",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise. Learn more. Text credit: NASA/Kathryn […]",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/"
+    },
+    {
+      "category": "Scienza",
+      "title": "NASA Data to Discovery Challenge",
+      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
+    },
+    {
+      "category": "Scienza",
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the […]",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
+    },
+    {
+      "category": "Cultura",
+      "title": "The Lord of the Rings: The Hunt for Gollum first trailer takes us back to Middle-earth",
+      "summary": "Jamie Dornan, Kate Winslet, Anya Taylor-Joy and Ian McKellen star in the Andy Serkis-directed adventure taking place before Peter Jackson’s original trilogy The Lord of the Rings is further down the path toward a big-screen return as Warner Bros has released the first teaser for next year’s The Lord of the Rings: The Hunt for Gollum, directed by Andy Serkis . Serkis, of course, played Gollum, the indelibly sniveling former possessor of Sauron’s ring, in Peter Jackson’s film trilogy. The new trailer , released on Monday, sees Serkis reprise his role alongside Ian McKellen as Gandalf, Elijah Wood as Frodo, and Lee Pace as Thranduil. Continue reading...",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "The Guardian Culture",
+      "url": "https://www.theguardian.com/film/2026/dec/14/lord-of-the-rings-the-hunt-for-gollum-first-movie-trailer"
+    },
+    {
+      "category": "Cultura",
+      "title": "Spring Awakening review – beloved musical reawakens for an underpowered revival",
+      "summary": "Studio Seaview, New York Duncan Sheik and librettist Steven Sater’s Tony-winning adaptation of the 1891 makes its way back to the stage but there are too many wrong notes It has been over 10 years since the musical Spring Awakening, composer Duncan Sheik and librettist Steven Sater’s musical adaptation of German dramatist Frank Wedekind’s 1891 play, received a professional production in New York City. And it’s been a boggling 20 years since its original blockbuster run on Broadway. In that intervening time, the show appears to have shrunk; watching it now is not unlike returning to one’s high school and finding the old place less grand and looming than it once seemed. At least, that is how I encountered the show in this particular staging, directed by Danya Taymor at the Off-Broadway venue Studio Seaview. It’s in a more cramped space, and",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "The Guardian Culture",
+      "url": "https://www.theguardian.com/stage/2026/dec/14/spring-awakening-review"
+    },
+    {
+      "category": "Cultura",
+      "title": "All I want for Christmas is who? Writers on the best festive songs you might not know",
+      "summary": "As Mariah Carey and Bing Crosby rule the holiday playlists once again, Guardian writers have picked their favourite lesser-known seasonal picks A Spotify playlist of all the chosen tracks Christmas is the cruellest time of the year: the annual attempt to keep the holiday puppet dancing even as its strings fray more with every passing December. Cristina knows this terrible festive assemblage well, surveying the wreckage from the Grinch’s side of things, with a comic relish and theatricality to rival the Waitresses’ much-better-known, wry contribution to ZE Records’ 1981 Christmas compilation, A Christmas Record . But this is a no-wave take: cooler, drier and a little more outre. Framed like a miniature piece of downtown musical theatre, Cristina packs an extraordinary amount of character into these few minutes. There are shades upon shades",
+      "why": "",
+      "published": "2026-12-14",
+      "source": "The Guardian Culture",
+      "url": "https://www.theguardian.com/music/2026/dec/14/writers-on-the-best-christmas-songs-you-might-not-know"
+    }
+  ],
+  "outsideRadar": null,
+  "idea": null,
+  "watch": [],
+  "editorialNote": "Estratti RSS attribuiti, non articoli originali verificati integralmente."
+}
